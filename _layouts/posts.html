@@ -25,7 +25,7 @@
 							<article class="post">
 								<header>
 									<div class="title">
-										<h2>{{ page.title }}</h2>
+										<h2>{% if page.title_break %}{{ page.title | replace: ': ', ':<br>' }}{% else %}{{ page.title }}{% endif %}</h2>
 										<p>{{ page.subtitle | strip }}</p>
 									</div>
 									<div class="meta">
