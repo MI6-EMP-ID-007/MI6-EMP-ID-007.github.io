@@ -4,7 +4,7 @@ title: "The Ace of Games, Round 2: Mega Moolah"
 author: Abigail Benson
 topic: Games
 description: "Round 2 of The Ace of Games: our review of Microgaming's Mega Moolah, its four progressive jackpots and what its low RTP means for you."
-headerImg: theAceOfGamesGeneric.jpg
+headerImg: mega_moolah_jackpot_bonus.jpg
 subtitle: |
     One Game will be crowned as the undisputed winner amongst the Games. Can a jackpot giant take the title?
 ---
