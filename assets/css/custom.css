@@ -98,6 +98,12 @@
 
 .author-profile:last-of-type { border-bottom: 0; }
 
+.author-ai-note {
+	font-size: 0.85em;
+	font-style: italic;
+	opacity: 0.75;
+}
+
 .author-photo {
 	border-radius: 100%;
 	flex: 0 0 auto;
