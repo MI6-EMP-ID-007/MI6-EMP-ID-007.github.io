@@ -11,17 +11,42 @@ subtitle: |
 
 <h2>The slot that has made more millionaires than any other</h2>
 
-Round 1 gave us an electric classic. Round 2 is a very different kind of contender. This one does not try to win you over with fancy bonus rounds or a cinematic intro. It wins you over with a number that sits above the reels and keeps on climbing.
+Round 1 gave us an electric classic. Round 2 is a very different kind of contender. This one does not try to win you over with fancy bonus rounds or a cinematic intro. It wins you over with a number that keeps climbing, and this time we sat down and played it ourselves in free demo mode, screenshots in hand.
 <!--more-->
 Welcome back to The Ace of Games, our search for the best online Casino game in the world. If you missed the build-up, the links at the bottom of this page will catch you up. Today we are taking a look at the one and only Mega Moolah.
 
-The setup could not be simpler. Mega Moolah is a safari-themed slot with 5 reels, 3 rows and 25 fixed paylines. Lions, elephants, giraffes and zebras fill the reels, and the whole thing looks every bit as old as it is. Microgaming released it back in 2006 and, unlike many games from that era, it never faded away. It never needed to. It has one trick, and it is a very good one.
+**A safari with one trick**
+
+The setup could not be simpler. Mega Moolah is a safari-themed slot with 5 reels, 3 rows and 25 fixed paylines. Zebras, antelopes, buffalo and giraffes fill the reels alongside the card symbols from 10 to Ace, and the whole thing looks every bit as old as it is. Microgaming released it back in 2006 and, unlike many games from that era, it never faded away. It never needed to. It has one trick, and it is a very good one.
+
+{:.image.featured} 
+![The Mega Moolah reels: zebras, antelopes, card symbols and the four jackpot meters above them]({{"images/mega_moolah_reels.jpg" | relative_url | strip_html}})
+
+Everything in this post was captured in a free demo with play money, so no real money was staked or won. Now look at the top of the screen. Those four meters are the whole point of the game, and we will come back to them in a moment. The "25 Lines" panels on either side are a reminder that the paylines are fixed, so there is nothing to set up before you spin. The monkey at the bottom right of the last reel is the scatter, more on him below.
 
 **Four jackpots, one wheel**
 
-Mega Moolah is a progressive jackpot slot. A small slice of every bet placed on the game, at every casino that offers it, is added to a shared prize pool. That is why the top prize can grow into a sum that no ordinary slot could ever afford to pay.
+Mega Moolah is a progressive jackpot slot. A small slice of every bet placed on the game, at every casino that offers it, is added to a shared prize pool. That is why the top prize can grow into a sum that no ordinary slot could ever afford to pay. Even the game's tile in a casino lobby shows the live total, and it ticks upwards while you look at it.
 
-There are four jackpots in total: Mini, Minor, Major and the mighty Mega. Any spin on the game can trigger the Jackpot Wheel, and once the wheel appears you are guaranteed to win one of the four. Bigger bets give you better odds of landing the bigger jackpots, but you do not need a huge stake to be in with a chance.
+{:.image.featured} 
+![The Mega Moolah tile in a casino lobby, showing a live jackpot of over 16 million euros]({{"images/mega_moolah_jackpot_tile.jpg" | relative_url | strip_html}})
+
+There are four jackpots in total: Mini, Minor, Major and the mighty Mega. Any spin on the game can trigger the Jackpot Bonus, and when it does, the game announces it in no uncertain terms.
+
+{:.image.featured} 
+![The Mega Moolah Jackpot Bonus banner appearing over the reels]({{"images/mega_moolah_jackpot_bonus.jpg" | relative_url | strip_html}})
+
+Once that banner appears you are guaranteed to win one of the four. The reels give way to the Jackpot Wheel, with the four prizes listed on the left. Press Spin and the wheel decides your fate.
+
+{:.image.featured} 
+![The Mega Moolah Jackpot Wheel with the Mega, Major, Minor and Mini jackpots listed on the left]({{"images/mega_moolah_jackpot_wheel.jpg" | relative_url | strip_html}})
+
+When our demo wheel stopped, the screen read "Congratulations! You have won 1,000,003.30 in the Jackpot Bonus". That is the Mega jackpot, which was sitting at 999,981.84 on the wheel screen a few moments earlier and kept ticking up as it spun. It was play money, of course, and the demo's jackpot meters are not the live ones: the lobby tile above shows the real network total.
+
+{:.image.featured} 
+![The Mega Moolah congratulations screen showing a Jackpot Bonus win of 1,000,003.30]({{"images/mega_moolah_jackpot_won.jpg" | relative_url | strip_html}})
+
+The odds are the catch. Bigger bets give you better chances of landing the bigger jackpots, but the wheel itself is rare. Most sessions will never see that banner.
 
 **The Lion and the Monkey**
 
