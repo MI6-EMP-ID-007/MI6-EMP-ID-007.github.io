@@ -21,6 +21,7 @@ redirect_from:
 exclude:
   - issues.md
   - README.md
+  - NewPostTemplate.md
 defaults:
   - scope:
       path: ""
