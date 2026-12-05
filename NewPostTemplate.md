@@ -76,3 +76,18 @@ Date: 05.12.2026
 ```
 
 Notes: Subject of the lesson: wagering requirements. New author (Jeremy Asimba) and new topic page "Lessons" (`/topics/lessons/`) created for this request; lessons are titled "Casinocademy Lessons: <subject>". Header image: the generic Ace of Games image, visuals to follow. Titled "Casinocademy Lessons: Wagering Requirements". Post file: `_posts/2026-12-05-Casinocademy-Lessons-Wagering-Requirements.md`. The "RTP and Volatility Explained" post was also retitled "Casinocademy Lessons: ..." and moved to `_posts/2017-09-03-Casinocademy-Lessons-RTP-and-Volatility-Explained.md` (old URL redirects).
+
+---
+
+## Request: King of Deposits Pt. 2 - Visa (lesson)
+
+```
+Type: New
+Topic: Lesson
+Author: Andrew Morris
+Date: 01.12.2026
+```
+
+Content guidance: "King of deposits pt. 2 - Visa". The most used payment method in the world. How it works. Fraud risks. Safety tips. Budgeting risks. Check back for alternatives.
+
+Notes: Topic "Lesson" maps to the topic "Lessons" (Pt. 1 is under Payments). Header image: `Casino.jpg` (as in Pt. 1), visuals to follow. Title follows Pt. 1: "King of Deposits Pt. 2 - Visa". Post file: `_posts/2026-12-01-King-of-Deposits-Pt.2.md`. Written without a numeric score; the post has an "At a glance" summary instead (Pt. 1 promised the score at the top).
