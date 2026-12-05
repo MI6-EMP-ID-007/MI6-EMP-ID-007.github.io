@@ -90,4 +90,4 @@ Date: 01.12.2026
 
 Content guidance: "King of deposits pt. 2 - Visa". The most used payment method in the world. How it works. Fraud risks. Safety tips. Budgeting risks. Check back for alternatives.
 
-Notes: Topic "Lesson" maps to the topic "Lessons" (Pt. 1 is under Payments). Header image: `Casino.jpg` (as in Pt. 1), visuals to follow. Title follows Pt. 1: "King of Deposits Pt. 2 - Visa". Post file: `_posts/2026-12-01-King-of-Deposits-Pt.2.md`. Written without a numeric score; the post has an "At a glance" summary instead (Pt. 1 promised the score at the top).
+Notes: Requested as Topic "Lesson", then moved to the topic "Payments" to sit with Pt. 1. Header image: `Casino.jpg` (as in Pt. 1), visuals to follow. Title follows Pt. 1: "King of Deposits Pt. 2 - Visa". Post file: `_posts/2026-12-01-King-of-Deposits-Pt.2.md`. Written without a numeric score; the post has an "At a glance" summary instead (Pt. 1 promised the score at the top).
