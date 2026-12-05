@@ -19,7 +19,7 @@ Before the first game steps into the ring, here is how the contest works.
 
 Every game is judged on the same five points, so the comparison is fair:
 
-- **Return to player (RTP).** The share of all the money wagered on a game that it pays back over the long run. A higher RTP means a lower house edge. We explain it properly in [RTP and Volatility Explained]({% post_url 2017-09-03-The-Ace-of-Games %}).
+- **Return to player (RTP).** The share of all the money wagered on a game that it pays back over the long run. A higher RTP means a lower house edge. We explain it properly in [RTP and Volatility Explained]({% post_url 2017-09-03-Casinocademy-Lessons-RTP-and-Volatility-Explained %}).
 - **Volatility.** How the wins are spread out: small and frequent, or rare and big. This decides how a game feels to play and how long your budget lasts.
 - **Bonus features.** Free spins, multipliers, wilds and everything else that makes a game more than a spinning wheel. We care about how often features show up and how much they really add.
 - **Playability.** Is the game easy to understand? Does it run smoothly on a phone? Are the bets flexible enough for small budgets?

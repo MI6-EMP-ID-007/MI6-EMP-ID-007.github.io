@@ -1,15 +1,17 @@
 ---
 layout: posts
-title: "The Ace of Games: RTP and Volatility Explained"
+title: "Casinocademy Lessons: RTP and Volatility Explained"
 author: Andrew Morris
-topic: Games
+topic: Lessons
+redirect_from:
+  - /2017/09/03/The-Ace-of-Games.html
 description: "RTP and volatility explained in plain English: the two numbers every online slot player should understand before picking a game."
 headerImg: theAceOfGamesGeneric.jpg
 subtitle: |
-    Two numbers every slot player should understand before we start scoring games.
+    Two numbers every slot player should understand before you pick your next game.
 ---
 
-Before we score a single game in The Ace of Games contest, we need to make sure we are all speaking the same language. Two terms come up in every serious conversation about slots: RTP and volatility. Once you understand them, you will never look at a game's info screen the same way again.
+Before we review a single game, we need to make sure we are all speaking the same language. Two terms come up in every serious conversation about slots: RTP and volatility. Once you understand them, you will never look at a game's info screen the same way again.
 
 <!--more-->
 
@@ -35,10 +37,10 @@ That is why we look at both. As a rule of thumb, if you want to play for longer 
 
 **Where to find these numbers**
 
-Most games show their RTP in the help or info screen. Check it at the casino where you actually play, because the figure there is the one that counts. Volatility is not always stated, which is one more reason we will tell you how each of our contenders behaves.
+Most games show their RTP in the help or info screen. Check it at the casino where you actually play, because the figure there is the one that counts. Volatility is not always stated, which is one more reason our game reviews tell you how each game behaves.
 
 **A common myth**
 
 Every spin is independent. A game is never "due" a win because it has been cold for a while, and it is never "hot" either. Do not let anyone, including your own gut, convince you otherwise.
 
-Next up: [Meet the Contenders]({% post_url 2017-09-04-The-Ace-of-Games %}).
+Ready to see these numbers in action? Our Ace of Games reviews put them to work, starting with [Meet the Contenders]({% post_url 2017-09-04-The-Ace-of-Games %}).

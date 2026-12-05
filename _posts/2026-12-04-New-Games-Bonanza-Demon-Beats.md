@@ -20,7 +20,7 @@ Welcome to New Games Bonanza. Our Ace of Games reviews look at the established f
 
 Demon Beats has 5 reels, 4 rows and 178 paylines, with wins forming from the leftmost reel on at least three adjacent reels. The listed RTP is 96.08% and the volatility is high, so expect some quiet spells between the big moments. Bets run from 0.20 to 100.00 per spin, which leaves room for cautious players and high rollers alike. The top win is listed as 10,000 times your bet.
 
-If you read our piece on [RTP and Volatility Explained]({% post_url 2017-09-03-The-Ace-of-Games %}), you will know what that adds up to. The RTP is perfectly respectable, a lot kinder than the one on [Mega Moolah]({% post_url 2026-11-05-The-Ace-of-Games %}), but high volatility means the fun is in the feature rounds rather than in a steady drip of small wins. Compare that with the 243 Ways of [Thunderstruck II]({% post_url 2017-09-06-The-Ace-of-Games %}) and you can see two very different ideas of what a good slot should feel like.
+If you read our piece on [RTP and Volatility Explained]({% post_url 2017-09-03-Casinocademy-Lessons-RTP-and-Volatility-Explained %}), you will know what that adds up to. The RTP is perfectly respectable, a lot kinder than the one on [Mega Moolah]({% post_url 2026-11-05-The-Ace-of-Games %}), but high volatility means the fun is in the feature rounds rather than in a steady drip of small wins. Compare that with the 243 Ways of [Thunderstruck II]({% post_url 2017-09-06-The-Ace-of-Games %}) and you can see two very different ideas of what a good slot should feel like.
 
 **Avalanches and colossal symbols**
 

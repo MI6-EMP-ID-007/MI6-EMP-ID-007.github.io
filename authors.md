@@ -1,6 +1,6 @@
 ---
 title: Authors
-description: "Meet Andrew Morris and Abigail Benson, the writers behind Casinocademy's casino guides, bonus breakdowns and game reviews."
+description: "Meet Andrew Morris, Abigail Benson and Jeremy Asimba, the writers behind Casinocademy's casino guides, bonus breakdowns and game reviews."
 layout: single
 subtitle: |
     Get to know the people who write for Casinocademy.

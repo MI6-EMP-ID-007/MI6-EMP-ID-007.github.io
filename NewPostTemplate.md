@@ -13,12 +13,29 @@ It is excluded from the built site (`exclude:` in `_config.yml`).
 <!-- SOURCE TEMPLATE START: do not fill in, do not edit. Copy it instead.   -->
 <!-- ====================================================================== -->
 
-## SOURCE TEMPLATE (do not fill in)
+## SOURCE TEMPLATE: new game (do not fill in)
 
 ```
 Type: New
 Topic: New Game
 Game: Game Name
+Author: Author Name
+Date: dd.mm.yyyy
+```
+
+<!-- ====================================================================== -->
+<!-- SOURCE TEMPLATE END                                                    -->
+<!-- ====================================================================== -->
+
+<!-- ====================================================================== -->
+<!-- SOURCE TEMPLATE START: lessons. Do not fill in, do not edit.           -->
+<!-- ====================================================================== -->
+
+## SOURCE TEMPLATE: lessons (do not fill in)
+
+```
+Type: New
+Topic: Lesson
 Author: Author Name
 Date: dd.mm.yyyy
 ```
@@ -46,3 +63,16 @@ Date: 04.12.2026
 ```
 
 Notes: "Andrew Morrison" was published as "Andrew Morris" (the name in `_data/authors.yml`). Topic "New Game" maps to the existing topic "Games". Header image: the generic Ace of Games image, visuals to follow. Not part of the Ace of Games series: titled "New Games Bonanza: Demon Beats" with the game name on a second line (`title_break: true` in the front matter). Post file: `_posts/2026-12-04-New-Games-Bonanza-Demon-Beats.md`.
+
+---
+
+## Request: Wagering Requirements (lesson)
+
+```
+Type: New
+Topic: Lesson
+Author: Jeremy Asimba
+Date: 05.12.2026
+```
+
+Notes: Subject of the lesson: wagering requirements. New author (Jeremy Asimba) and new topic page "Lessons" (`/topics/lessons/`) created for this request; lessons are titled "Casinocademy Lessons: <subject>". Header image: the generic Ace of Games image, visuals to follow. Titled "Casinocademy Lessons: Wagering Requirements". Post file: `_posts/2026-12-05-Casinocademy-Lessons-Wagering-Requirements.md`. The "RTP and Volatility Explained" post was also retitled "Casinocademy Lessons: ..." and moved to `_posts/2017-09-03-Casinocademy-Lessons-RTP-and-Volatility-Explained.md` (old URL redirects).

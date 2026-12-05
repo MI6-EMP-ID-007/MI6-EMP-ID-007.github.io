@@ -15,5 +15,5 @@ We are also on Facebook and Twitter and would love for you to follow us there.
 
 **Explore the site**
 
-- Meet the people behind it on our [authors page](/authors), or go straight to [Andrew Morris](/authors/andrew-morris/) or [Abigail Benson](/authors/abigail-benson/).
-- Browse everything we have written by [topic](/topics/): [Games](/topics/games/), [Bonuses](/topics/bonuses/), [Payments](/topics/payments/), [Casinos](/topics/casinos/) and [Site News](/topics/site-news/).
+- Meet the people behind it on our [authors page](/authors), or go straight to [Andrew Morris](/authors/andrew-morris/), [Abigail Benson](/authors/abigail-benson/) or [Jeremy Asimba](/authors/jeremy-asimba/).
+- Browse everything we have written by [topic](/topics/): [Games](/topics/games/), [Bonuses](/topics/bonuses/), [Lessons](/topics/lessons/), [Payments](/topics/payments/), [Casinos](/topics/casinos/) and [Site News](/topics/site-news/).

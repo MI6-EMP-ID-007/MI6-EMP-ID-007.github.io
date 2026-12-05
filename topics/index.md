@@ -2,7 +2,7 @@
 title: Topics
 layout: single
 permalink: /topics/
-description: "Browse every Casinocademy post by topic: games, bonuses, payments, casinos and site news."
+description: "Browse every Casinocademy post by topic: games, bonuses, lessons, payments, casinos and site news."
 subtitle: |
     Everything we have written, sorted by subject.
 ---

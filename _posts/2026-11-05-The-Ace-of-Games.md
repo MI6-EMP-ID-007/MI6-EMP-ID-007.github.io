@@ -56,7 +56,7 @@ It is a solid feature, but let us be honest, it is not the reason anybody plays 
 
 **Here is the catch**
 
-Remember what we said about win percentages in [RTP and Volatility Explained]({% post_url 2017-09-03-The-Ace-of-Games %})? Mega Moolah is the perfect example of why that number matters. Its RTP is commonly listed at around 88%, which is a lot lower than most slots. Because a part of every bet feeds the jackpot, less of it goes back to you in regular wins.
+Remember what we said about win percentages in [RTP and Volatility Explained]({% post_url 2017-09-03-Casinocademy-Lessons-RTP-and-Volatility-Explained %})? Mega Moolah is the perfect example of why that number matters. Its RTP is commonly listed at around 88%, which is a lot lower than most slots. Because a part of every bet feeds the jackpot, less of it goes back to you in regular wins.
 
 That does not make it a bad game. It makes it a different kind of game. You are not paying for steady value here, you are paying for a lottery ticket that you can spin. Expect quiet stretches, and treat any session as entertainment first and a shot at the big one second.
 
