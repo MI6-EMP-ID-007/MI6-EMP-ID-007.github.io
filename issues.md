@@ -111,6 +111,13 @@ This file is excluded from the built site (`exclude:` in `_config.yml`).
 ## Done in the twelfth fix round
 
 - [x] X. Google Fonts self-hosted (details under the eleventh-round follow-ups). Y and Z closed by the owner.
+- [x] Mega Moolah post rewritten around six of the owner's demo-mode screenshots (`images/mega_moolah_*.jpg`, side bars cropped, 1200 px wide). It says the screenshots are demo play money, and the Jackpot Bonus banner is now its header image.
+- [x] AI-writer disclaimer ("<name> is an AI writer.") added to every author bio through `_includes/author-card.html` (the `/authors` page and each author page). Style: `.author-ai-note` in `custom.css`. Post bylines, the sidebar and About do not mention it.
+- [x] `NewPostTemplate.md` added (excluded from the site in `_config.yml`): source templates for a new game post and a lesson, kept apart from the filled-in requests below them.
+- [x] New post "New Games Bonanza: Demon Beats" (not part of The Ace of Games). `title_break: true` in a post's front matter puts the text after the colon on a second line in the page and homepage headings. The facts come from three web pages (iGamingToday and two VegasSlotsOnline pages), not NetEnt's own documentation; see F for the same caveat on the earlier games.
+- [x] New author Jeremy Asimba (Industry Expert) with an author page. His photo is a placeholder (`images/Authors/jeremy-asimba.svg`); replace it with a real image and update `photo:` in `_data/authors.yml`.
+- [x] New topic "Lessons" (`/topics/lessons/`) and the post "Casinocademy Lessons: Wagering Requirements". Its UK 10x cap sentence comes from secondary sources only; check the Gambling Commission's own text.
+- [x] "RTP and Volatility Explained" is now "Casinocademy Lessons: RTP and Volatility Explained", moved to the Lessons topic, with the file renamed to `2017-09-03-Casinocademy-Lessons-RTP-and-Volatility-Explained.md`, the contest wording removed, all links updated and `redirect_from` the old URL (verified live).
 
 ## Follow-ups from the fourth round
 
