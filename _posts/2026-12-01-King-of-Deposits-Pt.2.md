@@ -4,7 +4,7 @@ title: King of Deposits Pt. 2 - Visa
 author: Andrew Morris
 topic: Payments
 description: "King of Deposits, part 2: how Visa deposits work at online casinos, the fraud and budgeting risks, and the safety tips to follow before you pay."
-headerImg: Casino.jpg
+headerImg: VISA-logo.png
 subtitle: |
     The card in nearly everybody's wallet. Does it deserve the crown?
 ---

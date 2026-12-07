@@ -91,3 +91,19 @@ Date: 01.12.2026
 Content guidance: "King of deposits pt. 2 - Visa". The most used payment method in the world. How it works. Fraud risks. Safety tips. Budgeting risks. Check back for alternatives.
 
 Notes: Requested as Topic "Lesson", then moved to the topic "Payments" to sit with Pt. 1. Header image: `Casino.jpg` (as in Pt. 1), visuals to follow. Title follows Pt. 1: "King of Deposits Pt. 2 - Visa". Post file: `_posts/2026-12-01-King-of-Deposits-Pt.2.md`. Written without a numeric score; the post has an "At a glance" summary instead (Pt. 1 promised the score at the top).
+
+---
+
+## Request: Demon Beats (player experience)
+
+```
+Type: New
+Topic: Player Experience
+Game: Demon Beats
+Author: Abigail Benson
+Date: 07.12.2026
+```
+
+Content guidance: choose images from the Demon Beats folder. One section gives a short explanation of the bonus options and says they are very expensive. One section follows the free spins feature. At the end, rate the game as enjoyable, well animated but nothing special.
+
+Notes: New topic page "Player Experience" (`/topics/player-experience/`). Titled "Player Experience: Demon Beats" with the game name on a second line (`title_break: true`). Header image: the 11.47.10 screenshot (`demon-beats-intro.jpg`). Rated 3 out of 5. Post file: `_posts/2026-12-07-Player-Experience-Demon-Beats.md`.
