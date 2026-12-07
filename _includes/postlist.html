@@ -6,6 +6,6 @@
 		</header>
 		{% assign headerImg = 'images/' | append:post.headerImg %}
 		<a href="{{ post.url }}" class="image">
-		<img src="{{headerImg | relative_url}}" alt="{{post.title}}"></a>
+		<img src="{{headerImg | relative_url}}" alt="{{post.title}}"{% include img-size.html path=post.headerImg %}></a>
 	</article>
 </li>

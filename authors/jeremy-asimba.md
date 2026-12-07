@@ -3,7 +3,7 @@ title: Jeremy Asimba
 layout: single
 permalink: /authors/jeremy-asimba/
 author_name: Jeremy Asimba
-description: "Everything written by Jeremy Asimba, Casinocademy's industry expert with over 20 years in online casinos: lessons on how bonuses, wagering and the rest really work."
+description: "Everything written by Jeremy Asimba, Casinocademy's industry expert with over 20 years in online casinos: lessons on how bonuses and wagering really work."
 subtitle: |
     Industry Expert at Casinocademy
 ---

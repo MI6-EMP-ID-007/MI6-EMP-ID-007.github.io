@@ -12,13 +12,13 @@
 										{% assign authorImg = '/images/' | append: author_data.photo %}
 										<a href="{{ '/authors' | relative_url }}#{{ post.author | slugify }}" class="author">
 										<span class="name">{{ post.author }}</span>
-										<img src="{{ authorImg | relative_url}}" alt="{{post.author}}"{% unless forloop.first %} loading="lazy"{% endunless %} /></a>
+										<img src="{{ authorImg | relative_url}}" alt="{{post.author}}"{% include img-size.html path=author_data.photo %}{% unless forloop.first %} loading="lazy"{% endunless %} /></a>
 									</div>
                                 				</header>
 								
                                 				{% assign headerImg = 'images/' | append:post.headerImg %}
 	                            				<a href="{{ post.url }}" class="image featured">
-                                				<img src="{{headerImg | relative_url}}" alt="{{post.title}}"{% unless forloop.first %} loading="lazy"{% endunless %}></a>
+                                				<img src="{{headerImg | relative_url}}" alt="{{post.title}}"{% include img-size.html path=post.headerImg %}{% unless forloop.first %} loading="lazy"{% endunless %}></a>
                                 				{{ post.excerpt }}
                                 
                                 				<footer>

@@ -3,7 +3,7 @@ layout: posts
 title: "Casinocademy Lessons: Wagering Requirements"
 author: Jeremy Asimba
 topic: Lessons
-description: "Wagering requirements explained by an industry veteran: what playthrough means, how to work out what a bonus really costs and what to check before you accept one."
+description: "Wagering requirements explained by an industry veteran: what playthrough means, what a bonus really costs and what to check before you accept one."
 headerImg: theAceOfGamesGeneric.jpg
 subtitle: |
     The small print that decides whether a bonus is a gift or a trap.

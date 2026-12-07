@@ -1,0 +1,22 @@
+# Pixel width and height of images shown by the layouts, keyed by path under /images/.
+# Used by _includes/img-size.html to write width/height attributes so the page does not jump while images load.
+# Add an entry when you add a header image or author photo (sips -g pixelWidth -g pixelHeight <file> on a Mac).
+"bestCasino.jpg": [1200, 544]
+"Casino.jpg": [1200, 500]
+"comingSoon.jpg": [800, 533]
+"GoldChest.jpg": [1200, 500]
+"golden-throne.jpg": [1200, 500]
+"meditation.jpg": [1200, 500]
+"sunset.jpg": [1200, 799]
+"theAceOfGamesGeneric.jpg": [844, 360]
+"throne2.jpg": [1200, 500]
+"thunderstruck_ii.jpg": [1024, 617]
+"mega_moolah_jackpot_bonus.jpg": [1200, 675]
+"mega_moolah_reels.jpg": [1200, 675]
+"mega_moolah_jackpot_wheel.jpg": [1200, 675]
+"mega_moolah_jackpot_won.jpg": [1200, 675]
+"mega_moolah_jackpot_tile.jpg": [671, 900]
+"CasinocademyLogo.png": [449, 449]
+"Authors/andrew-morris.jpg": [300, 300]
+"Authors/abigail-benson.jpg": [300, 300]
+"Authors/jeremy-asimba.svg": [300, 300]

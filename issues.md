@@ -136,6 +136,7 @@ This file is excluded from the built site (`exclude:` in `_config.yml`).
 ## Pinned (decide later)
 
 - [x] 7. Fake engagement numbers. **Superseded 2026-11-28: the likes and comments counters were removed from the site** (post pages and homepage cards; the heart and comment icon styles too), so there is nothing fake left to replace with a backend. The sidebar tagline "as voted for by you" was changed to "Our top posts". The "Most Popular" heading is still just the 4 newest posts (see 49).
+- [ ] 60. Post and page titles are `<h2>`; the only `<h1>` on every page is the site logo ("Casinocademy(Beta)"), at the same level as the sidebar headings. Search engines and screen readers expect the title to be the `<h1>`. Fix: swap the heading levels in the layouts and keep the look with CSS. **Pinned: fix later.**
 - [ ] 11. Twitter and Facebook footer icons link to `#`, and the About page asks visitors to follow you there.
 - [ ] 13. 3 of the 5 nav items (Casino Rankings, Bonus Rankings, and formerly Authors) go to the same "coming soon" page, and its browser title is the raw text `comingSoon`.
 - [ ] 56. Test that `support@casinocademy.com` receives mail (MX and SPF records exist). **Pinned: tackle with the better contact form (B).**

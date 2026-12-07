@@ -1,0 +1,29 @@
+{%- comment -%}
+  Previous/next links at the end of a post, by post date.
+  Lessons (topic "Lessons") also get previous/next lesson links, counting only lessons.
+  site.posts is newest first, so the entry after the current one is the older (previous) post.
+{%- endcomment -%}
+{%- if page.topic == "Lessons" -%}
+	{%- assign lessons = site.posts | where: "topic", "Lessons" -%}
+	{%- assign prev_lesson = nil -%}{%- assign next_lesson = nil -%}
+	{%- for lesson in lessons -%}
+		{%- if lesson.url == page.url -%}
+			{%- assign older_i = forloop.index0 | plus: 1 -%}
+			{%- assign newer_i = forloop.index0 | minus: 1 -%}
+			{%- if older_i < lessons.size -%}{%- assign prev_lesson = lessons[older_i] -%}{%- endif -%}
+			{%- if newer_i >= 0 -%}{%- assign next_lesson = lessons[newer_i] -%}{%- endif -%}
+		{%- endif -%}
+	{%- endfor -%}
+	{%- if prev_lesson or next_lesson %}
+<nav class="post-nav" aria-label="Lessons">
+	{% if prev_lesson %}<a class="post-nav-prev" href="{{ prev_lesson.url | relative_url }}"><span>&larr; Previous lesson</span>{{ prev_lesson.title }}</a>{% endif %}
+	{% if next_lesson %}<a class="post-nav-next" href="{{ next_lesson.url | relative_url }}"><span>Next lesson &rarr;</span>{{ next_lesson.title }}</a>{% endif %}
+</nav>
+	{%- endif -%}
+{%- endif %}
+{%- if page.previous or page.next %}
+<nav class="post-nav" aria-label="Posts">
+	{% if page.previous %}<a class="post-nav-prev" href="{{ page.previous.url | relative_url }}"><span>&larr; Previous post</span>{{ page.previous.title }}</a>{% endif %}
+	{% if page.next %}<a class="post-nav-next" href="{{ page.next.url | relative_url }}"><span>Next post &rarr;</span>{{ page.next.title }}</a>{% endif %}
+</nav>
+{%- endif %}

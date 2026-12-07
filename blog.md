@@ -1,5 +1,5 @@
 ---
-title: Blogs
+title: Blog
 description: "Every Casinocademy post in one place: game reviews, bonus guides, deposit method tests and casino checklists for online players."
 layout: single
 subtitle: |

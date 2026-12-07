@@ -6,9 +6,9 @@
 		<!-- Author Img -->
 		{% assign author_data = site.data.authors | where: "name", post.author | first %}
 		{% assign authorImg = '/images/' | append: author_data.photo %}
-		<a href="{{ post.url }}" class="author"><img src="{{ authorImg | relative_url}}" alt="{{ post.author }}" loading="lazy"></a>
+		<a href="{{ post.url }}" class="author"><img src="{{ authorImg | relative_url}}" alt="{{ post.author }}"{% include img-size.html path=author_data.photo %} loading="lazy"></a>
 	</header>
 	{% assign headerImg = 'images/' | append:post.headerImg %}
 	<a href="{{ post.url }}" class="image">
-	<img src="{{headerImg | relative_url}}" alt="{{post.title}}" loading="lazy"></a>
+	<img src="{{headerImg | relative_url}}" alt="{{post.title}}"{% include img-size.html path=post.headerImg %} loading="lazy"></a>
 </article>

@@ -167,3 +167,50 @@
 	flex: 1 1 10em;
 	margin: 0;
 }
+
+/* ---------- Images ---------- */
+
+/* Images carry width/height attributes (see _data/images.yml) so space is reserved while they load; this keeps them scaling with their width. */
+img[width][height] { height: auto; }
+
+/* ---------- Previous / next post links ---------- */
+
+.post-nav {
+	border-top: solid 1px rgba(160, 160, 160, 0.3);
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1em;
+	justify-content: space-between;
+	margin: 2em 0 0 0;
+	padding: 1.5em 0 0 0;
+}
+
+.post-nav + .post-nav {
+	border-top: 0;
+	margin-top: 0;
+}
+
+.post-nav a {
+	border-bottom: 0;
+	flex: 1 1 14em;
+	max-width: 48%;
+}
+
+.post-nav span {
+	display: block;
+	font-family: "Raleway", Helvetica, sans-serif;
+	font-size: 0.7em;
+	font-weight: 800;
+	letter-spacing: 0.25em;
+	text-transform: uppercase;
+}
+
+.post-nav .post-nav-next {
+	margin-left: auto;
+	text-align: right;
+}
+
+@media screen and (max-width: 736px) {
+	.post-nav a { max-width: 100%; }
+	.post-nav .post-nav-next { text-align: left; }
+}

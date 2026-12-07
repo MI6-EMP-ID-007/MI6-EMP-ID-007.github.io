@@ -1,0 +1,3 @@
+{%- comment -%} Writes width/height attributes for an image listed in _data/images.yml. Parameter: path (relative to /images/). Writes nothing for unlisted images. {%- endcomment -%}
+{%- assign img_size = site.data.images[include.path] -%}
+{%- if img_size %} width="{{ img_size[0] }}" height="{{ img_size[1] }}"{% endif -%}

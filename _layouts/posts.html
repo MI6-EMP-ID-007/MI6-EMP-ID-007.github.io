@@ -36,13 +36,14 @@
 										{% assign authorImg = '/images/' | append: author_data.photo %}
 										<a href="{{ '/authors' | relative_url }}#{{ page.author | slugify }}" class="author">
 										<span class="name">{{ page.author }}</span>
-										<img src="{{ authorImg | relative_url}}" alt="{{page.author}}" /></a>
+										<img src="{{ authorImg | relative_url}}" alt="{{page.author}}"{% include img-size.html path=author_data.photo %} /></a>
 									</div>
 								</header>
 								{%- assign headerImg = 'images/' | append:page.headerImg -%}
 								<span class="image featured">
-								<img src="{{ headerImg | relative_url}}" alt="{{page.title}}" /></span>
+								<img src="{{ headerImg | relative_url}}" alt="{{page.title}}"{% include img-size.html path=page.headerImg %} /></span>
 								{{ content }}
+								{% include post-nav.html %}
 								
 								<footer>
 									<ul class="stats">

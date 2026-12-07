@@ -46,3 +46,5 @@ Each method gets tested on the same six points:
 - **Security and convenience:** how safe it feels and how easy it is to use.
 
 Each weekly report puts the score right at the top of the post, as promised.
+
+Next up: [King of Deposits Pt. 2 - Visa]({% post_url 2026-12-01-King-of-Deposits-Pt.2 %}).
