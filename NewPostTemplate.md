@@ -107,3 +107,18 @@ Date: 07.12.2026
 Content guidance: choose images from the Demon Beats folder. One section gives a short explanation of the bonus options and says they are very expensive. One section follows the free spins feature. At the end, rate the game as enjoyable, well animated but nothing special.
 
 Notes: New topic page "Player Experience" (`/topics/player-experience/`). Titled "Player Experience: Demon Beats" with the game name on a second line (`title_break: true`). Header image: the 11.47.10 screenshot (`demon-beats-intro.jpg`). Rated 3 out of 5. Post file: `_posts/2026-12-07-Player-Experience-Demon-Beats.md`.
+
+---
+
+## Request: King of Deposits Pt. 3 - Mastercard (lesson)
+
+```
+Type: New
+Topic: Payments
+Author: Andrew Morris
+Date: 14.12.2026
+```
+
+Content guidance: none beyond "King of Deposits Pt. 3" (Mastercard, next in the Pt. 1 line-up).
+
+Notes: Follows the Pt. 2 structure (at a glance, how it works, risks, safety tips, verdict) but focuses on Mastercard vs Visa, prepaid cards and Maestro. Header image: `Mastercard-logo.png` (supplied by the owner, padded to 1200x675 on white). No numeric score, as in Pt. 2. Post file: `_posts/2026-12-14-King-of-Deposits-Pt.3.md`. Unverified: Maestro being phased out, Identity Check naming, UK credit-card gambling ban (carried over from Pt. 2).

@@ -104,7 +104,9 @@
 	opacity: 0.75;
 }
 
-.author-photo {
+/* The [width][height] selectors are needed to beat the global "img[width][height] { height: auto; }" rule, which otherwise lets the flex row stretch the photo into a tall oval. */
+img.author-photo[width][height] {
+	align-self: flex-start;
 	border-radius: 100%;
 	flex: 0 0 auto;
 	height: 7em;
