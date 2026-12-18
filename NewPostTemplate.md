@@ -122,3 +122,18 @@ Date: 14.12.2026
 Content guidance: none beyond "King of Deposits Pt. 3" (Mastercard, next in the Pt. 1 line-up).
 
 Notes: Follows the Pt. 2 structure (at a glance, how it works, risks, safety tips, verdict) but focuses on Mastercard vs Visa, prepaid cards and Maestro. Header image: `Mastercard-logo.png` (supplied by the owner, padded to 1200x675 on white). No numeric score, as in Pt. 2. Post file: `_posts/2026-12-14-King-of-Deposits-Pt.3.md`. Unverified: Maestro being phased out, Identity Check naming, UK credit-card gambling ban (carried over from Pt. 2).
+
+---
+
+## Request: Casinocademy Lessons: How to Read Bonus Terms
+
+```
+Type: New
+Topic: Lesson
+Author: Jeremy Asimba
+Date: 18.12.2026
+```
+
+Content guidance: "Casinocademy Lessons, how to read bonus terms."
+
+Notes: Draft awaiting approval. Complements the Wagering Requirements lesson (links to it) rather than repeating the maths: offer types, where to find the terms, key clauses, tricky wording, red flags, two-minute checklist. Links to King of Deposits Pt. 1 (payment-method bonus eligibility) and Best Bonuses. Header image: generic Ace of Games image, as in the other lessons. Post file: `_posts/2026-12-18-Casinocademy-Lessons-How-to-Read-Bonus-Terms.md`. Written from general industry knowledge, no sources; the claim that some casinos exclude e-wallets from bonuses is common practice but unverified for any named casino.

@@ -3,7 +3,7 @@
 							<section id="intro">
 									<a href="{{ '/' | relative_url }}" class="logo"><img src="{{'images/CasinocademyLogo.png' | relative_url}}" alt="CasinocademyLogo" width="449" height="449" /></a>
 									<header>
-										<h2><a href="{{ '/' | relative_url }}">Casinocademy</a></h2>
+										{% if page.layout == 'homepage' %}<h1><a href="{{ '/' | relative_url }}">Casinocademy</a></h1>{% else %}<h2><a href="{{ '/' | relative_url }}">Casinocademy</a></h2>{% endif %}
 										<p>Your number one stop for online Casino Tips, Tricks and Hacks</p>
 									</header>
 								</section>

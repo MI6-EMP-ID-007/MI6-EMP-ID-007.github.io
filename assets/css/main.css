@@ -1497,7 +1497,7 @@
 		margin: 0 0 2em 0;
 	}
 
-	h1, h2, h3, h4, h5, h6 {
+	h1, h2, h3, h4, h5, h6, .site-name {
 		color: #3c3b3b;
 		font-family: "Raleway", Helvetica, sans-serif;
 		font-weight: 800;
@@ -1507,12 +1507,12 @@
 		text-transform: uppercase;
 	}
 
-		h1 a, h2 a, h3 a, h4 a, h5 a, h6 a {
+		h1 a, h2 a, h3 a, h4 a, h5 a, h6 a, .site-name a {
 			color: inherit;
 			border-bottom: 0;
 		}
 
-	h2 {
+	h1, h2 {
 		font-size: 1.1em;
 	}
 
@@ -2547,7 +2547,7 @@
 				padding: 3.75em 3em 3.3em 3em;
 			}
 
-				.post > header .title h2 {
+				.post > header .title h1, .post > header .title h2 {
 					font-weight: 900;
 					font-size: 1.5em;
 				}
@@ -2740,7 +2740,7 @@
 					width: calc(100% + 3em);
 				}
 
-					.post > header .title h2 {
+					.post > header .title h1, .post > header .title h2 {
 						font-size: 1.1em;
 					}
 
@@ -2917,14 +2917,15 @@
 				padding-left: 0;
 			}
 
-		#header h1 {
+		#header .site-name {
+			font-size: 1em;
 			height: inherit;
 			line-height: inherit;
 			padding: 0 0 0 1.5em;
 			white-space: nowrap;
 		}
 
-			#header h1 a {
+			#header .site-name a {
 				font-size: 0.7em;
 			}
 
@@ -3064,7 +3065,7 @@
 				line-height: 2.75em;
 			}
 
-				#header h1 {
+				#header .site-name {
 					padding: 0 0 0 1em;
 				}
 
@@ -3196,7 +3197,7 @@
 			margin: auto;
 		}
 
-	#intro header h2 {
+	#intro header h1, #intro header h2 {
 		font-size: 2em;
 		font-weight: 900;
 	}
@@ -3212,7 +3213,7 @@
 			text-align: center;
 		}
 
-			#intro header h2 {
+			#intro header h1, #intro header h2 {
 				font-size: 2em;
 			}
 
@@ -3237,7 +3238,7 @@
 				margin: 0 0 0.5em 0;
 			}
 
-			#intro header h2 {
+			#intro header h1, #intro header h2 {
 				font-size: 1.25em;
 			}
 
